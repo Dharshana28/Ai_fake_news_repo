@@ -1,0 +1,12 @@
+C:\Users\dhars\Downloads\news_detector\src\main\java\com\example\news_detector\config\WebClientConfig.java
+C:\Users\dhars\Downloads\news_detector\src\main\java\com\example\news_detector\controller\AnalysisController.java
+C:\Users\dhars\Downloads\news_detector\src\main\java\com\example\news_detector\entity\Analysis.java
+C:\Users\dhars\Downloads\news_detector\src\main\java\com\example\news_detector\model\AnalysisRequest.java
+C:\Users\dhars\Downloads\news_detector\src\main\java\com\example\news_detector\model\AnalysisResponse.java
+C:\Users\dhars\Downloads\news_detector\src\main\java\com\example\news_detector\model\AnalyticsResponse.java
+C:\Users\dhars\Downloads\news_detector\src\main\java\com\example\news_detector\model\CompareRequest.java
+C:\Users\dhars\Downloads\news_detector\src\main\java\com\example\news_detector\model\MLResponse.java
+C:\Users\dhars\Downloads\news_detector\src\main\java\com\example\news_detector\NewsDetectorApplication.java
+C:\Users\dhars\Downloads\news_detector\src\main\java\com\example\news_detector\repository\AnalysisRepository.java
+C:\Users\dhars\Downloads\news_detector\src\main\java\com\example\news_detector\service\DetectionService.java
+C:\Users\dhars\Downloads\news_detector\src\main\java\com\example\news_detector\service\MLClient.java

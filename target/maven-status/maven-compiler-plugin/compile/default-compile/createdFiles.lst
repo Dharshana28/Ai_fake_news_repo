@@ -1,0 +1,10 @@
+com\example\news_detector\controller\AnalysisController.class
+com\example\news_detector\config\WebClientConfig.class
+com\example\news_detector\entity\Analysis.class
+com\example\news_detector\model\MLResponse.class
+com\example\news_detector\repository\AnalysisRepository.class
+com\example\news_detector\model\AnalysisRequest.class
+com\example\news_detector\NewsDetectorApplication.class
+com\example\news_detector\model\AnalysisResponse.class
+com\example\news_detector\service\DetectionService.class
+com\example\news_detector\service\MLClient.class
